@@ -1,0 +1,21 @@
+package ejercicio.pkg1.vehiculo;
+
+public class Vehiculo {
+
+    private String marca;
+    private String modelo;
+
+    public Vehiculo(String marca, String modelo) {
+        this.marca = marca;
+        this.modelo = modelo;
+    }
+    
+    public void mostrarInfo() {
+        System.out.println("-----------------");
+        System.out.println("Marca: " + this.marca);
+        System.out.println("modelo: " + this.modelo);
+        
+    }
+    
+    
+}
